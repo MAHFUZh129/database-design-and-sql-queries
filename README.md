@@ -98,7 +98,7 @@ Stores ticket reservation records and connects attendees with events.
 
 The ERD illustrates the database structure, including tables, primary keys, foreign keys, constraints, and relationships.
 
-**ERD Link:** [View EventHive Database ERD](YOUR_PUBLIC_ERD_URL)
+**ERD Link:** https://drawsql.app/teams/mahfuz-hossain/diagrams/eventhive
 
 ---
 
@@ -193,30 +193,17 @@ eventhive-database-assignment/
 │
 ├── README.md
 ├── queries.sql
-└── eventhive-erd.png
 ```
 
 ---
 
 ## Viva Video
 
-The viva video contains answers to all four assignment questions.
+The viva video contains answers to all four questions.
 
 Each answer is recorded with the camera on and the face visible throughout the answer, following the assignment's recording requirements.
 
-**Viva Video Link:** [Watch EventHive Viva](YOUR_PUBLIC_VIVA_VIDEO_URL)
-
----
-
-## Submission Links
-
-| Deliverable | Link |
-|---|---|
-| GitHub Repository | [View Repository](YOUR_GITHUB_REPOSITORY_URL) |
-| ERD Diagram | [View ERD](YOUR_PUBLIC_ERD_URL) |
-| Viva Video | [Watch Viva](YOUR_PUBLIC_VIVA_VIDEO_URL) |
-
-All three submission links should be publicly accessible and verified in incognito mode.
+**Viva Video Link:** https://drive.google.com/drive/folders/1TtmMkmRd11z5dZN4MJaDY4PmNPKOWDYA?usp=sharing
 
 ---
 
